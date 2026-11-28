@@ -1,0 +1,34 @@
+/* React app layout overrides */
+body { min-height: 100vh; }
+.password-screen.is-visible { display: block; }
+.letter { display: block; }
+.letter-tabs { margin-bottom: 25px; }
+.letter-tab { text-decoration: none; }
+.letter-tab.active { background: #493b2b; color: #f4e8c7; }
+.password-screen form { width: 100%; }
+.password-screen .digit-boxes { display: flex; justify-content: center; gap: 12px; margin: 10px 0 18px; }
+.password-screen .password-digit { width: 58px !important; height: 64px; padding: 0 !important; font-size: 28px !important; text-align: center !important; margin: 0 !important; }
+.password-screen .error-message { margin-top: 12px; }
+
+/* The poem is portalled to document.body, so it escapes letter overflow and stacking contexts. */
+#poemModal.poem-modal.is-open {
+  display: flex !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2147483000 !important;
+}
+#poemModal.poem-modal:not(.is-open) {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+body.poem-modal-open { overflow: hidden !important; }
+
+/* Shared navigation and tab styles */
+.letter-tabs { display:flex; justify-content:center; gap:10px; margin:22px auto; flex-wrap:wrap; }
+.letter-tab { padding:10px 18px; background:transparent; border:1px solid #8a704c; color:#463827; font:16px Georgia,serif; cursor:pointer; text-decoration:none; }
+.letter-tab.active { background:#493b2b; color:#f4e8c7; }
+.letter-pane.active { display:block; }

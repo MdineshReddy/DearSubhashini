@@ -1,0 +1,194 @@
+.mr-letter-content {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 18px 8px;
+  font-size: 1.08rem;
+  line-height: 1.9;
+}
+.mr-letter-content p {
+  margin: 0 0 24px;
+}
+.handwritten-blue {
+  color: #145e80;
+  font-family: "Dancing Script", cursive;
+  font-size: 1.4em;
+}
+.center-line {
+  text-align: center;
+}
+.orange-line {
+  text-align: center;
+  color: #b66a25;
+  font-size: 1.25em;
+}
+.blue-line {
+  text-align: center;
+  color: #145e80;
+  font-size: 1.35em;
+}
+.signature-date {
+  text-align: right;
+  margin-top: 48px;
+  font-style: italic;
+}
+.mr-hero {
+  text-align: center;
+  margin: 18px 0 38px;
+  padding: 28px 18px 22px;
+  border-top: 1px solid #b8a477;
+  border-bottom: 1px solid #b8a477;
+}
+.mr-hero .pretitle {
+  color: #806846;
+  font:
+    11px Georgia,
+    serif;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.mr-hero h2 {
+  color: #4b3824;
+  font:
+    italic 38px "Dancing Script",
+    cursive;
+  margin: 0 0 8px;
+}
+.mr-hero .date-line {
+  color: #806846;
+  font:
+    italic 14px Georgia,
+    serif;
+}
+.mr-chapter:not(:first-of-type) {
+  margin: 38px 0 28px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(154, 129, 82, 0.55);
+}
+.mr-chapter h3 {
+  color: #5a4128;
+  font:
+    600 25px "Playfair Display",
+    Georgia,
+    serif;
+  letter-spacing: 0.5px;
+  margin: 0 0 18px;
+}
+.mr-chapter h3::first-letter {
+  color: #8a3434;
+  font-size: 1.18em;
+}
+.highlight-red {
+  color: #7b2929;
+  font-weight: 700;
+}
+.highlight-blue {
+  color: #145e80;
+  font-family: "Dancing Script", cursive;
+  font-size: 1.28em;
+  font-weight: 600;
+}
+.highlight-gold {
+  color: #8a5a1e;
+  font-weight: 700;
+}
+.mr-quote {
+  margin: 26px 0;
+  padding: 18px 24px;
+  border-left: 3px solid #8a3434;
+  background: rgba(244, 232, 201, 0.72);
+  color: #5c4932;
+  font:
+    italic 1.12rem/1.8 Georgia,
+    serif;
+  text-align: center;
+}
+.mr-episode {
+  margin: 15px 0;
+  padding: 16px 18px 16px 22px;
+  border: 1px solid rgba(169, 145, 99, 0.72);
+  border-left: 4px solid #74623f;
+  background: rgba(248, 239, 216, 0.58);
+  border-radius: 3px;
+}
+.episode-date {
+  display: block;
+  color: #9a672d;
+  font:
+    700 11px Georgia,
+    serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 7px;
+}
+.mr-reasons {
+  list-style: none;
+  counter-reset: mr-reasons;
+  margin: 18px 0 30px;
+  padding: 0;
+}
+.mr-reasons li {
+  counter-increment: mr-reasons;
+  position: relative;
+  margin: 9px 0;
+  padding: 12px 14px 12px 52px;
+  border-bottom: 1px solid rgba(160, 137, 94, 0.38);
+  color: #403522;
+}
+.mr-reasons li::before {
+  content: counter(mr-reasons, decimal-leading-zero);
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  color: #8a3434;
+  font:
+    12px Georgia,
+    serif;
+}
+.mr-epilogue {
+  margin-top: 42px;
+  padding: 34px 26px;
+  text-align: center;
+  background:
+    radial-gradient(
+      circle at 50% 0,
+      rgba(255, 255, 255, 0.72),
+      transparent 42%
+    ),
+    rgba(234, 217, 173, 0.72);
+  border: 1px solid #af9668;
+}
+.mr-epilogue p {
+  text-align: left;
+}
+.wand-line {
+  margin: 24px 0;
+  color: #5d4430;
+  font:
+    italic 24px "Dancing Script",
+    cursive;
+  text-align: center !important;
+}
+.proposal-line {
+  color: #145e80;
+  font:
+    600 1.18rem Georgia,
+    serif;
+}
+@media (max-width: 600px) {
+  .mr-hero h2 {
+    font-size: 31px;
+  }
+  .mr-chapter h3 {
+    font-size: 21px;
+  }
+  .mr-epilogue {
+    padding: 24px 15px;
+  }
+  .mr-episode {
+    padding: 14px 12px 14px 15px;
+  }
+  .mr-reasons li {
+    padding-left: 45px;
+  }
+}
