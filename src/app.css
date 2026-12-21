@@ -10,6 +10,9 @@ body { min-height: 100vh; }
 .password-screen .password-digit { width: 58px !important; height: 64px; padding: 0 !important; font-size: 28px !important; text-align: center !important; margin: 0 !important; }
 .password-screen .error-message { margin-top: 12px; }
 
+span, strong {
+  padding: 0 2px;
+}
 /* The poem is portalled to document.body, so it escapes letter overflow and stacking contexts. */
 #poemModal.poem-modal.is-open {
   display: flex !important;

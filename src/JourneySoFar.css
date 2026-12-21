@@ -1,0 +1,75 @@
+/* Month list, matching the episode boxes used in the "To Mr.D" letter. */
+
+.journey-months {
+  list-style: none;
+}
+
+.journey-months li {
+  margin-bottom: 14px;
+}
+
+.journey-month {
+  display: block;
+  padding: 16px 18px 16px 22px;
+  border: 1px solid rgba(169, 145, 99, 0.72);
+  border-left: 4px solid #74623f;
+  border-radius: 3px;
+  background: rgba(248, 239, 216, 0.58);
+  color: inherit;
+  text-decoration: none;
+  transition:
+    background 0.2s ease,
+    border-left-color 0.2s ease;
+}
+
+.journey-month:hover,
+.journey-month:focus-visible {
+  background: rgba(244, 232, 201, 0.95);
+  border-left-color: #7b2929;
+}
+
+.journey-month:focus-visible {
+  outline: 2px solid #7b2929;
+  outline-offset: 2px;
+}
+
+.journey-month-range {
+  display: block;
+  padding: 0;
+  margin-bottom: 7px;
+  color: #9a672d;
+  font: 700 11px Georgia, serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.journey-month-name {
+  display: block;
+  padding: 0;
+  margin-bottom: 6px;
+  color: #5a4128;
+  font: 600 25px "Playfair Display", Georgia, serif;
+}
+
+.journey-month-summary {
+  display: block;
+  padding: 0;
+  color: #403522;
+  font: italic 15px/1.8 Georgia, serif;
+}
+
+@media (max-width: 600px) {
+  .journey-month-name {
+    font-size: 21px;
+  }
+
+  .journey-month-summary {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .journey-month {
+    transition: none;
+  }
+}

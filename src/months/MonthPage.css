@@ -1,0 +1,183 @@
+/* Month timeline, in the same parchment palette as the letters.
+   Note: app.css pads every span/strong by 0 2px, so spans reset it here. */
+
+.month-back {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #7a6240;
+  font: italic 14px Georgia, serif;
+  text-decoration: none;
+  border-bottom: 1px solid #9c8051;
+}
+
+.month-back:hover {
+  color: #7b2929;
+  border-bottom-color: #7b2929;
+}
+
+.tl {
+  list-style: none;
+}
+
+.tl-event {
+  display: grid;
+  grid-template-columns: 52px 22px minmax(0, 1fr);
+  column-gap: 8px;
+}
+
+.tl-date {
+  text-align: right;
+}
+
+.tl-day {
+  display: block;
+  padding: 0;
+  color: #7b2929;
+  font: italic 34px/1 Georgia, serif;
+}
+
+.tl-weekday {
+  display: block;
+  padding: 0;
+  margin-top: 3px;
+  color: #826d4d;
+  font: italic 13px Georgia, serif;
+}
+
+.tl-rail {
+  position: relative;
+  padding: 0;
+}
+
+.tl-rail::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 10px;
+  bottom: 0;
+  width: 1px;
+  background: #9c8051;
+  transform: translateX(-50%);
+}
+
+.tl-rail::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 8px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #f2e6c6;
+  border: 2px solid #7b2929;
+  transform: translateX(-50%);
+}
+
+.tl-event:last-child .tl-rail::before {
+  bottom: auto;
+  height: 12px;
+}
+
+.tl-body {
+  padding-bottom: 30px;
+}
+
+.tl-event:last-child .tl-body {
+  padding-bottom: 0;
+}
+
+.tl-title {
+  margin-bottom: 12px;
+  color: #5a4128;
+  font: 600 20px/1.3 "Playfair Display", Georgia, serif;
+}
+
+.tl-quotes {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tl-quote {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 9px 14px 10px 16px;
+  border: 1px solid rgba(169, 145, 99, 0.6);
+  border-left: 3px solid #74623f;
+  border-radius: 3px;
+  background: rgba(248, 239, 216, 0.58);
+}
+
+.tl-quote-dinesh {
+  border-left-color: #145e80;
+}
+
+.tl-quote-subhashini {
+  margin-left: 28px;
+  border-left-color: #7b2929;
+}
+
+.tl-who {
+  padding: 0;
+  font: 700 11px Georgia, serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.tl-quote-dinesh .tl-who {
+  color: #145e80;
+}
+
+.tl-quote-subhashini .tl-who {
+  color: #7b2929;
+}
+
+.tl-time {
+  margin-left: 10px;
+  padding: 0;
+  color: #826d4d;
+  font: italic 12px Georgia, serif;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.tl-text {
+  padding: 0;
+  color: #403522;
+  font: 15px/1.75 Georgia, "Times New Roman", serif;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .tl-event {
+    grid-template-columns: 40px 16px minmax(0, 1fr);
+    column-gap: 6px;
+  }
+
+  .tl-day {
+    font-size: 26px;
+  }
+
+  .tl-weekday {
+    font-size: 12px;
+  }
+
+  .tl-title {
+    font-size: 17px;
+  }
+
+  .tl-quote {
+    padding: 8px 10px 9px 12px;
+  }
+
+  .tl-quote-subhashini {
+    margin-left: 14px;
+  }
+
+  .tl-text {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+}

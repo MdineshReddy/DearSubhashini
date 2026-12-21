@@ -7,7 +7,7 @@
   max-width: 760px;
   margin: 0 auto;
   padding: 36px 24px 60px;
-  color: #eae4e8;
+  color: #4b3824;
   font-family: inherit;
   line-height: 1.9;
   letter-spacing: 0.15px;
@@ -23,7 +23,7 @@
   font-size: 0.72rem;
   letter-spacing: 5px;
   text-transform: uppercase;
-  color: #c89cae;
+  color: #82613d;
   margin-bottom: 15px;
 }
 
@@ -32,11 +32,11 @@
   font-weight: 300;
   letter-spacing: 4px;
   margin: 0;
-  color: #f3dce6;
+  color: #493522;
 }
 
 .us-subtitle {
-  color: #b7a5ae;
+  color: #715b42;
   font-size: 0.95rem;
   font-style: italic;
   margin-top: 12px;
@@ -45,7 +45,7 @@
 .us-divider {
   margin-top: 30px;
   font-size: 1.5rem;
-  color: #cda8ba;
+  color: #8b6847;
 }
 
 .us-chapter {
@@ -54,7 +54,7 @@
 
 .us-chapter h3 {
   text-align: center;
-  color: #e6bdce;
+  color: #63452e;
   font-weight: 400;
   font-size: 1.35rem;
   letter-spacing: 1.5px;
@@ -66,7 +66,7 @@
   display: block;
   width: 45px;
   height: 1px;
-  background: #9b7287;
+  background: #9b8052;
   margin: 18px auto 0;
 }
 
@@ -75,11 +75,11 @@
   text-align: left;
   font-size: 1rem;
   line-height: 2;
-  color: #ddd2d9;
+  color: #57432e;
 }
 
 .us-emphasis {
-  color: #f0c8d9 !important;
+  color: #754b32 !important;
   font-style: italic;
   font-weight: 500;
 }
@@ -92,7 +92,7 @@
   text-align: center !important;
   font-size: 1.3rem !important;
   line-height: 2.1 !important;
-  color: #f2d4e2 !important;
+  color: #5b3e2b !important;
   letter-spacing: 0.8px;
   margin: 40px 0 !important;
 }
@@ -106,24 +106,24 @@
 .us-footer {
   text-align: center;
   padding: 45px 0 10px;
-  border-top: 1px solid rgba(205, 168, 186, 0.2);
+  border-top: 1px solid rgba(107, 78, 49, 0.25);
 }
 
 .us-heart {
-  color: #d78ca8;
+  color: #9a493b;
   font-size: 1.8rem;
   margin-bottom: 20px;
   animation: us-heart-pulse 3s ease-in-out infinite;
 }
 
 .us-footer p {
-  color: #cbb7c2;
+  color: #72583b;
   margin: 8px 0;
 }
 
 .us-signature {
   font-size: 1.45rem;
-  color: #f1d3e0 !important;
+  color: #633e2c !important;
   font-style: italic;
   letter-spacing: 1px;
 }
@@ -131,7 +131,7 @@
 .us-footer-note {
   display: block;
   margin-top: 20px;
-  color: #99838f;
+  color: #8b7654;
   font-size: 0.85rem;
   font-style: italic;
 }

@@ -61,7 +61,7 @@ export default function UsContent() {
         </p>
 
         <p>
-          But somewhere between that first meeting, the coffees, the
+          But somewhere between that first meeting, the
           conversations, the laughter, the badminton, the movie references, the
           lemonade and all those little things... we stopped being two strangers
           trying to figure out whether we were right for each other.
